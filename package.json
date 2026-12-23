@@ -1,0 +1,12 @@
+{
+  "name": "platform-1",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "echo Select an app from apps/verified-builds.json",
+    "build": "echo Build promoted apps only"
+  }
+}
