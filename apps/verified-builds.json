@@ -1,0 +1,25 @@
+{
+  "name": "platform-1",
+  "private": true,
+  "description": "Curated registry of verified Platform 1 Vercel builds",
+  "builds": [
+    {
+      "name": "PlatFormula.One Live",
+      "source": "https://github.com/proclean808/platformula-one-live",
+      "url": "https://platformula-one-live.vercel.app",
+      "status": "verified-live"
+    },
+    {
+      "name": "PF1 Core / Living Pitch",
+      "source": "https://github.com/proclean808/pf1-core",
+      "url": "https://pf1-core.vercel.app",
+      "status": "verified-live"
+    },
+    {
+      "name": "PF1 App Installer",
+      "source": "https://github.com/proclean808/pf1-app-installer",
+      "url": null,
+      "status": "vercel-ready-static-pwa"
+    }
+  ]
+}
